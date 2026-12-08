@@ -26,6 +26,8 @@ try {
     $conn->exec("USE gestionStock");
     //echo "Base de donnees selectionnee !<br>";
 
+
+    
     // craeation de table 
 
     $sql1 = "CREATE TABLE IF NOT EXISTS Produit (
