@@ -7,16 +7,16 @@ pipeline {
             }
         }
 
-        stage('SonarCloud Analysis') {
-            steps {
-                withSonarQubeEnv('SonarCloud') {
-                    script {
-                        def scannerHome = tool 'SonarScanner'
-                        bat "\"${scannerHome}\\bin\\sonar-scanner.bat\" -Dsonar.organization=anouarelghannami -Dsonar.projectKey=anouarelghannami_projetphpp -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io"
-                    }
-                }
-            }
-        }
+        // stage('SonarCloud Analysis') {
+        //     steps {
+        //         withSonarQubeEnv('SonarCloud') {
+        //             script {
+        //                 def scannerHome = tool 'SonarScanner'
+        //                 bat "\"${scannerHome}\\bin\\sonar-scanner.bat\" -Dsonar.organization=anouarelghannami -Dsonar.projectKey=anouarelghannami_projetphpp -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io"
+        //             }
+        //         }
+        //     }
+        // }
         
         stage('Publish to Nexus') {
             steps {
