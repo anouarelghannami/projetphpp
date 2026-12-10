@@ -29,6 +29,13 @@ pipeline {
                 }
             }
         }
+
+        stage('Deploy to XAMPP') {
+            steps {
+                echo 'Deploiement vers XAMPP...'
+                bat 'powershell -Command "if (Test-Path C:\\xampp\\htdocs\\projet) { Remove-Item C:\\xampp\\htdocs\\projet -Recurse -Force }; Expand-Archive -Path projet.zip -DestinationPath C:\\xampp\\htdocs\\projet -Force"'
+            }
+        }
     }
 }
 // ===================================
