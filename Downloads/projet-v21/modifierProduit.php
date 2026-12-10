@@ -112,7 +112,7 @@ if (isset($_POST['id'], $_POST['designation'], $_POST['categorie'], $_POST['prix
                     <div class="row">
                         <input type="submit" class="form-control bg-primary text-white" value="Mettre a jour">
                     </div>
-                    <h1>je vais arrive a ce que j'espere c'est seulemet temps</h1>
+                    <h1>je vais arrive a ce que j'espere c'est seulemet temps </h1>
                 </form>
                 
             </div>
