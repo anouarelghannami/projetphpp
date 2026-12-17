@@ -115,6 +115,7 @@ if (isset($_POST['id'], $_POST['designation'], $_POST['categorie'], $_POST['prix
                     <h1>j'ai commancer maintenant</h1>
                 </form>
                 
+                
             </div>
         </div>
     </section>
